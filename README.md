@@ -54,8 +54,8 @@ Setup, start to finish:
 
 This repository contains **no Bryce or MetaCreations files**. You need:
 
-- an ISO image of your own Bryce 3D or Bryce 4 CD, and
-- for Bryce 4, the serial number from your box or CD sleeve.
+- an ISO image from Internet archive [Bryce 4](https://archive.org/details/bryce4) & [Bryce 3D](https://archive.org/details/Bryce3DCD)
+- and keys are Bryce_4:BF00WBB-0000000-CUY & Bryce_3D:BDZPLED-070-0000000-NBA-001-HBUVMLF.
 
 Your serial is checked on your PC by the disc's own checker and never sent anywhere.
 
