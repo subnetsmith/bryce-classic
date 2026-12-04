@@ -8,10 +8,11 @@
 Run **Bryce 3D** (1997) and **Bryce 4** (1999) on a modern Windows PC from your own disc:
 installed in one step, full screen, no virtual machine.
 
-![Bryce 4 on Windows 11, enlarged by BryceScale with its menu open](docs/bryce4-fullscreen.png)
+![Demo: pick your disc image, Setup unpacks Bryce 4, asks for the serial, then Bryce 4 opens full screen with the BryceScale menu](docs/demo.gif)
 
-*Bryce 4 on Windows 11 at 1.5x with the BryceScale menu open. BryceScale hides itself from screen capture,
-so this picture is a capture of Bryce enlarged the way BryceScale does it, next to the menu's own `--preview` drawing.*
+*From disc image to full-screen Bryce 4. This is a composite: Setup's windows as drawn by `BryceSetup.exe --preview`,
+then real captures of Bryce 4 on Windows 11, enlarged the way BryceScale does it, next to the menu's own `--preview` drawing
+(BryceScale hides itself from screen capture, so a plain recording would not show it).*
 
 ## Why
 
@@ -33,6 +34,11 @@ running it is a fixed 640×480 window in the middle of a modern screen. Bryce Cl
 - **Small.** Two exes, about 34 KB zipped, built with the C# compiler that ships with Windows.
 
 ## Screenshots
+
+![Bryce 4 on Windows 11, enlarged by BryceScale with its menu open](docs/bryce4-fullscreen.png)
+
+*Bryce 4 on Windows 11 at 1.5x with the BryceScale menu open. BryceScale hides itself from screen capture,
+so this picture is a capture of Bryce enlarged the way BryceScale does it, next to the menu's own `--preview` drawing.*
 
 | Bryce 4, as rendered on Windows 11 | Bryce 3D on Windows 11 |
 |---|---|
@@ -106,6 +112,15 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 Uses the C# compiler that comes with Windows (.NET Framework 4). Output goes to `dist\`, and the
 build runs BryceScale's self-test. `BryceScale.exe --preview menu.png` and
 `BryceSetup.exe --preview <folder>` draw the menu and Setup's windows to PNG files.
+
+## Similar projects
+
+- [BryceDock](https://github.com/RaymonDev/BryceDock) runs Bryce 3D in your web browser through Docker,
+  32-bit Wine and noVNC, on Linux, Windows or macOS (including Apple Silicon).
+- [Bryce for Apple Silicon Macs](https://github.com/highda/bryce-macos-installer) turns your own Bryce 2,
+  Bryce 3D or Bryce 4 CD into a Mac app, using a small Linux VM with Wine and FEX.
+
+Bryce Classic is for Windows 10 and 11: Bryce 3D and Bryce 4 run natively, with no VM, Docker or Wine.
 
 ## Credits
 
